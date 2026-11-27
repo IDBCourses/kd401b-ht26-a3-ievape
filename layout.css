@@ -1,0 +1,14 @@
+form,
+.form-example {
+  display: flex;
+  flex-direction: column;
+}
+form {
+  gap: 32px;
+}
+.form-example {
+  gap: 8px;
+}
+form,
+.form-example {
+}

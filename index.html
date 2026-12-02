@@ -21,11 +21,11 @@
 
   <body>
     <header>
-      <h1>Blog Site Title</h1>
+      <h1>Portfolio</h1>
       <nav>
         <ul>
-          <li><a href=".">Home</a></li>
-          <li><a href=".">About</a></li>
+          <li><a href=".">Projects</a></li>
+          <li><a href=".">About me</a></li>
           <li><a href=".">Contact</a></li>
         </ul>
       </nav>
@@ -33,30 +33,42 @@
 
     <main>
       <!-- Blog Post 1 -->
-      <article>
-        <h2>Title of the First Blog Post</h2>
+      <section>
+        <h3>About me</h3>
+        <figure>
+          <img
+            class="self-portrait"
+            src="images/IMG_0270.GIF"
+            alt="Me waving hello"
+          />
+          <figcaption>Hello!</figcaption>
+        </figure>
         <p>
-          <time datetime="2025-11-11">November 11, 2025</time> by Author Name
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eveniet
+          facere tempora odio reprehenderit laborum assumenda quasi quod
+          necessitatibus ullam incidunt obcaecati, consequuntur quia libero
+          totam esse tempore praesentium ab cum.
         </p>
-        <section>
-          <h3>About me</h3>
-          <figure>
-            <img
-              class="self-portrait"
-              src="images/IMG_0270.GIF"
-              alt="Me waving hello"
-            />
-            <figcaption>Hello!</figcaption>
-          </figure>
-          <p>
-            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eveniet
-            facere tempora odio reprehenderit laborum assumenda quasi quod
-            necessitatibus ullam incidunt obcaecati, consequuntur quia libero
-            totam esse tempore praesentium ab cum.
-          </p>
-        </section>
-        <section>
-          <h3>Main Content Section</h3>
+      </section>
+   <article>
+        <h2>My projects</h2>
+
+        <!-- Filter controls -->
+        <nav class="project-filter" aria-label="Filter projects by category">
+          <ul>
+            <li><button type="button" data-filter="all" aria-pressed="true">All</button></li>
+            <li><button type="button" data-filter="web-development" aria-pressed="false">Web Development</button></li>
+            <li><button type="button" data-filter="graphic-design" aria-pressed="false">Graphic Design</button></li>
+            <li><button type="button" data-filter="ux-design" aria-pressed="false">UX Design</button></li>
+          </ul>
+        </nav>
+
+        <!-- Announces the result to screen reader users when the filter changes -->
+        <p class="filter-status" aria-live="polite"></p>
+
+        <!-- Filterable projects -->
+        <section class="project" data-category="web-development">
+          <h3>Project 1</h3>
           <article>
             <figure>
               <img src="https://placehold.co/600x400" alt="placehold" />
@@ -70,12 +82,38 @@
             <p>More content goes here.</p>
           </article>
         </section>
-        <!-- Optional: Comments section -->
-        <section aria-label="Comments">
-          <h4>Comments</h4>
-          <p>Comment 1: Great post!</p>
+
+        <section class="project" data-category="graphic-design">
+          <h3>Project 2</h3>
+          <article>
+            <figure>
+              <img src="https://placehold.co/600x400" alt="placehold" />
+            </figure>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Soluta
+              corporis quam id architecto assumenda. Rem pariatur, consequuntur
+              fugiat commodi quam consectetur dolor rerum. Debitis eius nisi
+              eaque, alias voluptates incidunt?
+            </p>
+            <p>More content goes here.</p>
+          </article>
         </section>
-      </article>
+
+        <section class="project" data-category="ux-design">
+          <h3>Project 3</h3>
+          <article>
+            <figure>
+              <img src="https://placehold.co/600x400" alt="placehold" />
+            </figure>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Soluta
+              corporis quam id architecto assumenda. Rem pariatur, consequuntur
+              fugiat commodi quam consectetur dolor rerum. Debitis eius nisi
+              eaque, alias voluptates incidunt?
+            </p>
+            <p>More content goes here.</p>
+          </article>
+        </section>
 
       <!-- Optional: Sidebar with related content -->
       <aside>
@@ -88,9 +126,8 @@
     </main>
 
     <footer>
-      <p>&copy; 2025 Blog Site. All rights reserved.</p>
       <div>
-        <p>Contact Us</p>
+        <p>Contact me</p>
         <form action="https://api.web3forms.com/submit" method="POST">
           <div class="form-example">
             <label for="name">Enter your name: </label>
@@ -121,6 +158,7 @@
           </div>
         </form>
       </div>
+      <p>&copy; 2025 Blog Site. All rights reserved.</p>
     </footer>
   </body>
 </html>

@@ -69,3 +69,7 @@ form {
 input[type="submit"] {
   border: 2px var(--daylight-accent-tint-2);
 }
+.project-filter button[aria-pressed="true"] {
+  background: var(--daylight-accent);
+  color: var(--daylight-primary);
+}

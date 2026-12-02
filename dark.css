@@ -59,3 +59,9 @@ footer p a {
 .self-portrait {
   width: 250px;
 }
+form {
+  color: var(--nightfall-accent-tint-2);
+  border-color: var(--nightfall-accent-tint-2);
+}
+submit {
+}

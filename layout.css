@@ -9,9 +9,11 @@ form {
 .form-example {
   gap: 8px;
 }
-form,
-.form-example {
+
+input {
+  width: 50%;
 }
-form {
-  margin-right: 50%;
+
+input[type="submit"] {
+  background-color: pink;
 }

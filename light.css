@@ -63,3 +63,9 @@ button {
 .self-portrait {
   width: 250px;
 }
+form {
+  color: var(--daylight-neutral-shade-1);
+}
+input[type="submit"] {
+  border: 2px var(--daylight-accent-tint-2);
+}
